@@ -1,0 +1,16 @@
+"""
+train = dataset used for training
+val = dataset used for validation during training
+test = dataset used for final evaluation 
+"""
+train: ./KiteSurfs/train
+val: ./KiteSurfs/val
+test: ./KiteSurfs/test
+
+# Number of classes, number of classes objects in your dataset
+
+nc: 2
+
+# Class names -> these have to be same label as annotated in dataset
+
+names: ['kite', 'person']
